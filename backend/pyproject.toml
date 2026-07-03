@@ -1,0 +1,20 @@
+[project]
+name = "thermal-risk-monitor"
+version = "0.1.0"
+description = "AI Thermal Risk Monitoring Platform"
+readme = "../README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic",
+    "sqlalchemy",
+    "psycopg[binary]",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
